@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+    <title>Meu Perfil</title>
+</head>
+<body>
+    <h1>Sabrina</h1>
+
+    <p>
+        Oie, Meu nome é Sabrina. Eu amo arte em todas as formas que ela se encaixa, adoro ler e fazer pinturas em telas, as vezes escrevo poemas ou histórias também. Também amo escutar música, desenhar e jogar.
+    </p>
+
+    <h2>Coisas que eu gosto:</h2>
+    <ul>
+        <li>Ouvir música</li>
+        <li>Assistir séries e filmes</li>
+        <li>Jogar</li>
+        <li>Desenhar </li>
+        <li>Ler livros </li>
+    </ul>
+
+    <h2>Minha imagem:</h2>
+    <img src="minha-foto.jpg" alt="Minha foto ou algo que me represente" width="200">
+
+    <h2>Minhas redes sociais:</h2>
+    <p>
+        <a href="https://instagram.com/s4bbwz " target="_blank">Meu Instagram</a>
+    </p>
+</body>
+</html>
+
